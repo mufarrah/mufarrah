@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t">
+  <title id="t">A.Rahman Mufarrah. Software engineer and agent builder. Plan, build, test, check, sign-off, ship.</title>
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#E6EAEF"/></pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4D7C0F"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#59636E"/></marker>
+  </defs>
+  <rect width="1200" height="340" rx="16" fill="#FFFFFF"/>
+  <rect width="1200" height="340" rx="16" fill="url(#g)"/>
+  <text x="64" y="78" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="3" fill="#4D7C0F">BAHRAIN  ·  SHIPPING SOFTWARE SINCE 2021</text>
+  <text x="61" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5" fill="#1F2328">A.Rahman Mufarrah</text>
+  <path d="M64 202 V194 H732 V202" fill="none" stroke="#59636E" stroke-width="1.2"/>
+  <text x="398.0" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#59636E">AGENTS</text>
+  <path d="M768 202 V194 H908 V202" fill="none" stroke="#59636E" stroke-width="1.2"/>
+  <text x="838.0" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#59636E">A PERSON</text>
+  <line x1="64" y1="236.0" x2="1084" y2="236.0" stroke="#D0D7DE" stroke-width="2"/>
+  <circle r="5" fill="#4D7C0F"><animateMotion dur="5s" repeatCount="indefinite" path="M64 236.0 H1084"/></circle>
+  <path d="M662.0 258 C662.0 308 310.0 308 310.0 262" fill="none" stroke="#4D7C0F" stroke-width="1.6" stroke-dasharray="5 6" opacity="0.8" marker-end="url(#a)"/>
+  <circle r="3.5" fill="#4D7C0F"><animateMotion dur="2.5s" repeatCount="indefinite" path="M662.0 258 C662.0 308 310.0 308 310.0 262"/></circle>
+  <text x="486.0" y="320" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1" fill="#59636E">fails a check? fix it and run again</text>
+  <rect x="64" y="214" width="140" height="44" rx="22.0" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <text x="134.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#1F2328">PLAN</text>
+  <rect x="240" y="214" width="140" height="44" rx="22.0" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <text x="310.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#1F2328">BUILD</text>
+  <rect x="416" y="214" width="140" height="44" rx="22.0" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <text x="486.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#1F2328">TEST</text>
+  <rect x="592" y="214" width="140" height="44" rx="22.0" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+  <text x="662.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#1F2328">CHECK</text>
+  <rect x="768" y="214" width="140" height="44" rx="22.0" fill="#FFFFFF" stroke="#4D7C0F" stroke-width="1.5"/>
+  <text x="838.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#4D7C0F">SIGN-OFF</text>
+  <rect x="944" y="214" width="140" height="44" rx="22.0" fill="#4D7C0F" stroke="#4D7C0F" stroke-width="1.5"/>
+  <text x="1014.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#FFFFFF">SHIP</text>
+</svg>

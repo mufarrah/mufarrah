@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="605" height="44" viewBox="0 0 605 44" role="img" aria-labelledby="t">
+  <title id="t">AI tools: Claude Code, Claude API, MCP, Playwright, n8n</title>
+  <rect x="2" y="2" width="143.0" height="40" rx="20.0" fill="#161B22" stroke="#C6F432" stroke-width="1.5"/>
+  <text x="73.5" y="27.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#F0F6FC">Claude Code</text>
+  <rect x="157.0" y="2" width="134.0" height="40" rx="20.0" fill="#161B22" stroke="#C6F432" stroke-width="1.5"/>
+  <text x="224.0" y="27.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#F0F6FC">Claude API</text>
+  <rect x="303.0" y="2" width="71.0" height="40" rx="20.0" fill="#161B22" stroke="#C6F432" stroke-width="1.5"/>
+  <text x="338.5" y="27.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#F0F6FC">MCP</text>
+  <rect x="386.0" y="2" width="134.0" height="40" rx="20.0" fill="#161B22" stroke="#C6F432" stroke-width="1.5"/>
+  <text x="453.0" y="27.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#F0F6FC">Playwright</text>
+  <rect x="532.0" y="2" width="71.0" height="40" rx="20.0" fill="#161B22" stroke="#C6F432" stroke-width="1.5"/>
+  <text x="567.5" y="27.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#F0F6FC">n8n</text>
+</svg>

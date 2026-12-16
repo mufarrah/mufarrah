@@ -1,0 +1,104 @@
+# Draws every graph on the profile page inside this repo, once a day.
+# Nothing depends on someone else's server: each tool runs here, writes an SVG,
+# and the SVGs are committed to profile/ and profile-3d-contrib/.
+#
+# Token: works as-is with the built-in GITHUB_TOKEN.
+# Optional: add a repository secret named PROFILE_STATS_TOKEN (a token you create
+# yourself) to also count the languages of your private repositories.
+# See NOTES.md, "What only the owner can do".
+
+name: Profile graphs
+
+on:
+  schedule:
+    - cron: "17 21 * * *" # every day at 00:17 Bahrain time (21:17 UTC)
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-graphs.yml"
+      - ".github/profile-3d-contrib.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphs
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      # Each drawing step may fail on its own (for example a GitHub API hiccup).
+      # continue-on-error keeps yesterday's image instead of breaking the page.
+
+      - name: 3D contribution calendar (dark and light)
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-contrib.json
+
+      - name: Contribution snake (dark and light)
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake-dark.svg?palette=github-dark&color_snake=#C6F432&color_dots=#161B22,#2E3D12,#4F6B14,#86B518,#C6F432
+            profile/snake-light.svg?palette=github-light&color_snake=#3F6212&color_dots=#EBEDF0,#D9F99D,#A3E635,#65A30D,#3F6212
+
+      - name: Streak card (dark)
+        continue-on-error: true
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&timezone=Asia/Bahrain&hide_border=true&border_radius=12&background=0D1117&stroke=30363D&ring=C6F432&fire=C6F432&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=C6F432&sideLabels=8B949E&dates=8B949E
+          path: profile/streak-dark.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Streak card (light)
+        continue-on-error: true
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&timezone=Asia/Bahrain&hide_border=true&border_radius=12&background=F6F8FA&stroke=D0D7DE&ring=4D7C0F&fire=4D7C0F&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=4D7C0F&sideLabels=59636E&dates=59636E
+          path: profile/streak-light.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Top languages (dark)
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=c++,c,cmake,makefile,swift,objective-c&custom_title=Top%20languages&card_width=495&hide_border=true&border_radius=12&bg_color=0D1117&title_color=C6F432&text_color=F0F6FC
+          path: profile/top-langs-dark.svg
+          fail_on_error: true
+          token: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Top languages (light)
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=c++,c,cmake,makefile,swift,objective-c&custom_title=Top%20languages&card_width=495&hide_border=true&border_radius=12&bg_color=F6F8FA&title_color=4D7C0F&text_color=1F2328
+          path: profile/top-langs-light.svg
+          fail_on_error: true
+          token: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit the new images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in profile profile-3d-contrib; do
+            if [ -d "$d" ]; then git add -A -- "$d"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Update profile graphs"
+          git push || (git pull --rebase origin main && git push)
