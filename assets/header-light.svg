@@ -1,33 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t">
-  <title id="t">A.Rahman Mufarrah. Software engineer and agent builder. Plan, build, test, check, sign-off, ship.</title>
+  <title id="t">A.Rahman Mufarrah. One loop, shared: idea (me), design (together), build and test (agents), review (me), ship (together). My judgment, their speed.</title>
+  <style>.m{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif}.n{font-size:15px;font-weight:600;letter-spacing:2px;fill:#1F2328;text-anchor:middle}</style>
   <defs>
     <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#E6EAEF"/></pattern>
-    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4D7C0F"/></marker>
-    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#59636E"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4D7C0F"/></marker>
+    <linearGradient id="sp"><stop offset=".5" stop-color="#4D7C0F"/><stop offset=".5" stop-color="#1F2328"/></linearGradient>
+    <linearGradient id="t1"><stop offset=".5" stop-color="#4D7C0F"><animate attributeName="offset" dur="10s" repeatCount="indefinite" keyTimes="0;0.095;0.12;0.19;0.23;1" values=".5;.5;0;0;.5;.5"/></stop><stop offset=".5" stop-color="#1F2328"><animate attributeName="offset" dur="10s" repeatCount="indefinite" keyTimes="0;0.095;0.12;0.19;0.23;1" values=".5;.5;1;1;.5;.5"/></stop></linearGradient>
+    <linearGradient id="t5"><stop offset=".5" stop-color="#4D7C0F"><animate attributeName="offset" dur="10s" repeatCount="indefinite" keyTimes="0;0.575;0.6;0.67;0.71;1" values=".5;.5;0;0;.5;.5"/></stop><stop offset=".5" stop-color="#1F2328"><animate attributeName="offset" dur="10s" repeatCount="indefinite" keyTimes="0;0.575;0.6;0.67;0.71;1" values=".5;.5;1;1;.5;.5"/></stop></linearGradient>
   </defs>
   <rect width="1200" height="340" rx="16" fill="#FFFFFF"/>
   <rect width="1200" height="340" rx="16" fill="url(#g)"/>
-  <text x="64" y="78" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="3" fill="#4D7C0F">BAHRAIN  ·  SHIPPING SOFTWARE SINCE 2021</text>
-  <text x="61" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5" fill="#1F2328">A.Rahman Mufarrah</text>
-  <path d="M64 202 V194 H732 V202" fill="none" stroke="#59636E" stroke-width="1.2"/>
-  <text x="398.0" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#59636E">AGENTS</text>
-  <path d="M768 202 V194 H908 V202" fill="none" stroke="#59636E" stroke-width="1.2"/>
-  <text x="838.0" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#59636E">A PERSON</text>
-  <line x1="64" y1="236.0" x2="1084" y2="236.0" stroke="#D0D7DE" stroke-width="2"/>
-  <circle r="5" fill="#4D7C0F"><animateMotion dur="5s" repeatCount="indefinite" path="M64 236.0 H1084"/></circle>
-  <path d="M662.0 258 C662.0 308 310.0 308 310.0 262" fill="none" stroke="#4D7C0F" stroke-width="1.6" stroke-dasharray="5 6" opacity="0.8" marker-end="url(#a)"/>
-  <circle r="3.5" fill="#4D7C0F"><animateMotion dur="2.5s" repeatCount="indefinite" path="M662.0 258 C662.0 308 310.0 308 310.0 262"/></circle>
-  <text x="486.0" y="320" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1" fill="#59636E">fails a check? fix it and run again</text>
-  <rect x="64" y="214" width="140" height="44" rx="22.0" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
-  <text x="134.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#1F2328">PLAN</text>
-  <rect x="240" y="214" width="140" height="44" rx="22.0" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
-  <text x="310.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#1F2328">BUILD</text>
-  <rect x="416" y="214" width="140" height="44" rx="22.0" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
-  <text x="486.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#1F2328">TEST</text>
-  <rect x="592" y="214" width="140" height="44" rx="22.0" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
-  <text x="662.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#1F2328">CHECK</text>
-  <rect x="768" y="214" width="140" height="44" rx="22.0" fill="#FFFFFF" stroke="#4D7C0F" stroke-width="1.5"/>
-  <text x="838.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#4D7C0F">SIGN-OFF</text>
-  <rect x="944" y="214" width="140" height="44" rx="22.0" fill="#4D7C0F" stroke="#4D7C0F" stroke-width="1.5"/>
-  <text x="1014.0" y="241.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#FFFFFF">SHIP</text>
+  <text x="64" y="78" class="m" font-size="14" letter-spacing="3" fill="#4D7C0F">BAHRAIN  ·  SHIPPING SOFTWARE SINCE 2021</text>
+  <text x="61" y="152" class="s" font-size="68" font-weight="800" letter-spacing="-1.5" fill="#1F2328">A.Rahman Mufarrah</text>
+  <line x1="64" y1="236" x2="1084" y2="236" stroke="#D0D7DE" stroke-width="2"/>
+  <path d="M1014 262 C1014 314 134 314 134 262" fill="none" stroke="#4D7C0F" stroke-width="1.6" stroke-dasharray="5 6" opacity="0.8" marker-end="url(#a)"><animate attributeName="stroke-dashoffset" values="11;0" dur="1s" repeatCount="indefinite"/></path>
+  <text x="574" y="326" text-anchor="middle" class="m" font-size="12" letter-spacing="1" fill="#59636E">my judgment, their speed. every loop gets sharper.</text>
+  <g><circle r="13" fill="#1F2328" opacity="0.14"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.03;.15;.27;.51;.63" values="#1F2328;#4D7C0F;#1F2328;#1F2328;#4D7C0F;#1F2328"/></circle><circle r="8.5" fill="none" stroke="#1F2328" stroke-width="2"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.03;.15;.27;.51;.63" values="#1F2328;#4D7C0F;#1F2328;#1F2328;#4D7C0F;#1F2328"/></circle><circle r="4.5" fill="#4D7C0F"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.27;.51" values="#4D7C0F;#1F2328;#4D7C0F"/></circle><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" path="M134 236 H1014 V262 C1014 314 134 314 134 262 V236" keyPoints="0;0;0.0964;0.0964;0.1929;0.1929;0.2893;0.2893;0.3858;0.3858;0.4822;0.4822;1" keyTimes="0;0.07;0.12;0.19;0.24;0.31;0.36;0.43;0.48;0.55;0.6;0.67;1"/></g>
+  <rect x="64" y="214" width="140" height="44" rx="22" fill="#F6F8FA" stroke="#4D7C0F" stroke-width="1.5"/>
+  <rect x="64" y="214" width="140" height="44" rx="22" fill="#4D7C0F" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;.07;.11;.975;1" values="0.16;0.16;0;0;0.16"/></rect>
+  <rect x="59" y="209" width="150" height="54" rx="27" fill="none" stroke="#4D7C0F" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;.07;.11;.975;1" values=".75;.75;0;0;.75"/></rect>
+  <text x="134" y="241" class="m n">IDEA</text>
+  <rect x="240" y="214" width="140" height="44" rx="22" fill="#F6F8FA" stroke="url(#sp)" stroke-width="1.5"/>
+  <rect x="240" y="214" width="140" height="44" rx="22" fill="url(#t1)" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.095;0.12;0.19;0.23;1" values="0;0;0.16;0.16;0;0"/></rect>
+  <rect x="235" y="209" width="150" height="54" rx="27" fill="none" stroke="url(#t1)" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.095;0.12;0.19;0.23;1" values="0;0;.75;.75;0;0"/></rect>
+  <text x="310" y="241" class="m n">DESIGN</text>
+  <rect x="416" y="214" width="140" height="44" rx="22" fill="#F6F8FA" stroke="#1F2328" stroke-width="1.5"/>
+  <rect x="416" y="214" width="140" height="44" rx="22" fill="#1F2328" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.215;0.24;0.31;0.35;1" values="0;0;0.16;0.16;0;0"/></rect>
+  <rect x="411" y="209" width="150" height="54" rx="27" fill="none" stroke="#1F2328" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.215;0.24;0.31;0.35;1" values="0;0;.75;.75;0;0"/></rect>
+  <text x="486" y="241" class="m n">BUILD</text>
+  <rect x="592" y="214" width="140" height="44" rx="22" fill="#F6F8FA" stroke="#1F2328" stroke-width="1.5"/>
+  <rect x="592" y="214" width="140" height="44" rx="22" fill="#1F2328" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.335;0.36;0.43;0.47;1" values="0;0;0.16;0.16;0;0"/></rect>
+  <rect x="587" y="209" width="150" height="54" rx="27" fill="none" stroke="#1F2328" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.335;0.36;0.43;0.47;1" values="0;0;.75;.75;0;0"/></rect>
+  <text x="662" y="241" class="m n">TEST</text>
+  <rect x="768" y="214" width="140" height="44" rx="22" fill="#F6F8FA" stroke="#4D7C0F" stroke-width="1.5"/>
+  <rect x="768" y="214" width="140" height="44" rx="22" fill="#4D7C0F" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.455;0.48;0.55;0.59;1" values="0;0;0.16;0.16;0;0"/></rect>
+  <rect x="763" y="209" width="150" height="54" rx="27" fill="none" stroke="#4D7C0F" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.455;0.48;0.55;0.59;1" values="0;0;.75;.75;0;0"/></rect>
+  <text x="838" y="241" class="m n">REVIEW</text>
+  <rect x="944" y="214" width="140" height="44" rx="22" fill="#F6F8FA" stroke="url(#sp)" stroke-width="1.5"/>
+  <rect x="944" y="214" width="140" height="44" rx="22" fill="url(#t5)" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.575;0.6;0.67;0.71;1" values="0;0;0.16;0.16;0;0"/></rect>
+  <rect x="939" y="209" width="150" height="54" rx="27" fill="none" stroke="url(#t5)" stroke-width="1.5" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.575;0.6;0.67;0.71;1" values="0;0;.75;.75;0;0"/></rect>
+  <text x="1014" y="241" class="m n">SHIP</text>
 </svg>
